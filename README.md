@@ -1,16 +1,115 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Priyanka Kadam | React Developer Portfolio
 
-Currently, two official plugins are available:
+Welcome to my personal developer portfolio! This project showcases my professional profile, frontend development skills, projects, and experience as a Software Engineer and UI Developer.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🌐 Live Portfolio
 
-## React Compiler
+[View My Portfolio](https://my-portfolio-eight-puce-19.vercel.app)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 👩‍💻 About Me
 
-## Expanding the ESLint configuration
+I am a Software Engineer with 4+ years of experience in frontend development and UI development.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+I enjoy building responsive, user-friendly, and reusable web interfaces with a focus on clean code, performance, and user experience.
+
+## 🚀 Features
+
+- Responsive portfolio design
+- Modern dark-themed UI
+- About Me section
+- Technical Skills section
+- Featured Projects
+- Resume section
+- Contact section
+- GitHub and LinkedIn links
+- Lazy loading for improved performance
+
+## 🛠️ Technologies Used
+
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- Vite
+- Lucide React
+- Git and GitHub
+- Vercel
+
+## 📂 Project Structure
+
+```text
+my-portfolio/
+├── public/
+│   └── Priyanka-Resume.pdf
+├── src/
+│   ├── components/
+│   │   ├── Navbar.jsx
+│   │   ├── Hero.jsx
+│   │   ├── About.jsx
+│   │   ├── Skills.jsx
+│   │   ├── Projects.jsx
+│   │   ├── Resume.jsx
+│   │   ├── Contact.jsx
+│   │   └── Footer.jsx
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+## 💻 Run Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Priyankakadam136/my-portfolio.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd my-portfolio
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+Preview the production build:
+
+```bash
+npm run preview
+```
+
+## 🌍 Deployment
+
+This portfolio is deployed using **Vercel**.
+
+Every update pushed to the connected GitHub repository can trigger an automatic deployment.
+
+## 📬 Connect With Me
+
+- **GitHub:** [Priyanka Kadam](https://github.com/Priyankakadam136)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/priyanka-kadam7/)
+
+---
+
+⭐ Thank you for visiting my portfolio!
