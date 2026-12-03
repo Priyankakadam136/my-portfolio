@@ -1,5 +1,5 @@
 
-# Priyanka Kadam | React Developer Portfolio
+# Priyanka Kadam | UI Developer Portfolio
 
 Welcome to my personal developer portfolio! This project showcases my professional profile, frontend development skills, projects, and experience as a Software Engineer and UI Developer.
 
