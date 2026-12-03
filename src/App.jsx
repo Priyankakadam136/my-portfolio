@@ -1,22 +1,31 @@
 
+import { lazy, Suspense } from "react";
+
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
-import About from "./components/About";
-import Skills from "./components/Skills";
-import Projects from "./components/Projects";
-import Resume from "./components/Resume";
-import Contact from "./components/Contact";
 import Footer from "./components/Footer";
+
+const About = lazy(() => import("./components/About"));
+const Skills = lazy(() => import("./components/Skills"));
+const Projects = lazy(() => import("./components/Projects"));
+const Resume = lazy(() => import("./components/Resume"));
+const Contact = lazy(() => import("./components/Contact"));
 
 function App() {
   return (
     <>
- <Navbar />
+      <Navbar />
 
       <main>
         <Hero />
 
-        <Suspense fallback={<p className="loading">Loading section...</p>}>
+        <Suspense
+          fallback={
+            <div className="loading">
+              Loading section...
+            </div>
+          }
+        >
           <About />
           <Skills />
           <Projects />

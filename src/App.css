@@ -515,3 +515,12 @@
     font-size: 26px;
   }
 }
+
+.loading {
+  min-height: 150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #a78bfa;
+  font-size: 16px;
+}
